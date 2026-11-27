@@ -1,0 +1,10 @@
+{
+  "train_machines": 18,
+  "test_machines": 6,
+  "isolation_forest_roc_auc": 0.992,
+  "random_forest_roc_auc": 1.0,
+  "alert_threshold": 0.678,
+  "precision_failure_soon": 0.965,
+  "recall_failure_soon": 0.907,
+  "f1_failure_soon": 0.935
+}
